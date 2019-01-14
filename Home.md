@@ -1,6 +1,6 @@
 Welcome to the DeadLand_DesktopVersion wiki!
 
-Optimized zombie searching method and game dynamics
+**Optimized zombie searching method and game dynamics**
 
 This is a zombie survival game.
 * The game is a third person shooter.
