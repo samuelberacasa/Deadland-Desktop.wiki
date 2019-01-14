@@ -8,7 +8,3 @@ This is a zombie survival game.
 * The user can exchange points for weapons, ammunition, skills, open new areas and activate certain artifact
 * The game ends when the character loses his life points and is eliminated from the game. As soon as this happens, a menu will appear in which the user can record his three initials and thus keep his punctuation in the game
 * The game consists of simple controls and quick and effective interactions so that the game is fluid and the gameplay apeals to users
-
-![](https://github.com/samuelberacasa/DeadLand_OriginalVersion/blob/master/imagenes/demos/Deadland1.png)
-![](https://github.com/samuelberacasa/DeadLand_OriginalVersion/blob/master/imagenes/demos/Deadland2.png)
-![](https://github.com/samuelberacasa/DeadLand_OriginalVersion/blob/master/imagenes/demos/Deadland3.png)
